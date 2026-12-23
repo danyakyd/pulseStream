@@ -1,0 +1,10 @@
+FROM python:3.11-slim-bookworm
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 TZ=UTC
+RUN apt-get update && apt-get install -y --no-install-recommends openjdk-17-jre-headless procps ca-certificates bash && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir pyspark==3.5.8 httpx==0.28.1
+ENV SPARK_HOME=/usr/local/lib/python3.11/site-packages/pyspark PATH=/usr/local/lib/python3.11/site-packages/pyspark/bin:$PATH PYSPARK_PYTHON=/usr/local/bin/python
+WORKDIR /app
+COPY app ./app
+COPY spark_job.py .
+COPY scripts ./scripts
+RUN chmod +x scripts/*.sh

@@ -1,0 +1,2618 @@
+{
+  "id": null,
+  "uid": "pulsestream-iot",
+  "title": "PulseStream · Spark Standalone",
+  "tags": [
+    "iot",
+    "kafka",
+    "spark",
+    "victoriametrics"
+  ],
+  "schemaVersion": 41,
+  "version": 1,
+  "editable": true,
+  "graphTooltip": 1,
+  "timezone": "browser",
+  "refresh": "10s",
+  "time": {
+    "from": "now-10m",
+    "to": "now"
+  },
+  "timepicker": {
+    "refresh_intervals": [
+      "10s",
+      "15s",
+      "30s",
+      "1m",
+      "5m"
+    ]
+  },
+  "links": [
+    {
+      "title": "Управление датчиками (API)",
+      "type": "link",
+      "url": "http://localhost:8000/docs",
+      "targetBlank": true,
+      "icon": "external link",
+      "tooltip": "Отключение, имитация сбоя, пауза и порог"
+    },
+    {
+      "title": "Spark Driver — jobs / streaming",
+      "type": "link",
+      "url": "http://localhost:4040",
+      "targetBlank": true,
+      "icon": "external link"
+    },
+    {
+      "title": "Spark Master — workers (Standalone)",
+      "type": "link",
+      "url": "http://localhost:8080",
+      "targetBlank": true,
+      "icon": "external link"
+    }
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "location",
+        "label": "Геолокация",
+        "type": "custom",
+        "query": "loc-001,loc-002,loc-003,loc-004,loc-005,loc-006,loc-007,loc-008,loc-009,loc-010,loc-011,loc-012,loc-013,loc-014,loc-015,loc-016,loc-017,loc-018,loc-019,loc-020,loc-021,loc-022,loc-023,loc-024,loc-025,loc-026,loc-027,loc-028,loc-029,loc-030,loc-031,loc-032,loc-033,loc-034,loc-035,loc-036,loc-037,loc-038,loc-039,loc-040,loc-041,loc-042,loc-043,loc-044,loc-045,loc-046,loc-047,loc-048,loc-049,loc-050,loc-051,loc-052,loc-053,loc-054,loc-055,loc-056,loc-057,loc-058,loc-059,loc-060,loc-061,loc-062,loc-063,loc-064,loc-065,loc-066,loc-067,loc-068,loc-069,loc-070,loc-071,loc-072,loc-073,loc-074,loc-075,loc-076,loc-077,loc-078,loc-079,loc-080,loc-081,loc-082,loc-083,loc-084,loc-085,loc-086,loc-087,loc-088,loc-089,loc-090,loc-091,loc-092,loc-093,loc-094,loc-095,loc-096,loc-097,loc-098,loc-099,loc-100",
+        "current": {
+          "text": [
+            "loc-001"
+          ],
+          "value": [
+            "loc-001"
+          ]
+        },
+        "options": [
+          {
+            "text": "loc-001",
+            "value": "loc-001",
+            "selected": true
+          },
+          {
+            "text": "loc-002",
+            "value": "loc-002",
+            "selected": false
+          },
+          {
+            "text": "loc-003",
+            "value": "loc-003",
+            "selected": false
+          },
+          {
+            "text": "loc-004",
+            "value": "loc-004",
+            "selected": false
+          },
+          {
+            "text": "loc-005",
+            "value": "loc-005",
+            "selected": false
+          },
+          {
+            "text": "loc-006",
+            "value": "loc-006",
+            "selected": false
+          },
+          {
+            "text": "loc-007",
+            "value": "loc-007",
+            "selected": false
+          },
+          {
+            "text": "loc-008",
+            "value": "loc-008",
+            "selected": false
+          },
+          {
+            "text": "loc-009",
+            "value": "loc-009",
+            "selected": false
+          },
+          {
+            "text": "loc-010",
+            "value": "loc-010",
+            "selected": false
+          },
+          {
+            "text": "loc-011",
+            "value": "loc-011",
+            "selected": false
+          },
+          {
+            "text": "loc-012",
+            "value": "loc-012",
+            "selected": false
+          },
+          {
+            "text": "loc-013",
+            "value": "loc-013",
+            "selected": false
+          },
+          {
+            "text": "loc-014",
+            "value": "loc-014",
+            "selected": false
+          },
+          {
+            "text": "loc-015",
+            "value": "loc-015",
+            "selected": false
+          },
+          {
+            "text": "loc-016",
+            "value": "loc-016",
+            "selected": false
+          },
+          {
+            "text": "loc-017",
+            "value": "loc-017",
+            "selected": false
+          },
+          {
+            "text": "loc-018",
+            "value": "loc-018",
+            "selected": false
+          },
+          {
+            "text": "loc-019",
+            "value": "loc-019",
+            "selected": false
+          },
+          {
+            "text": "loc-020",
+            "value": "loc-020",
+            "selected": false
+          },
+          {
+            "text": "loc-021",
+            "value": "loc-021",
+            "selected": false
+          },
+          {
+            "text": "loc-022",
+            "value": "loc-022",
+            "selected": false
+          },
+          {
+            "text": "loc-023",
+            "value": "loc-023",
+            "selected": false
+          },
+          {
+            "text": "loc-024",
+            "value": "loc-024",
+            "selected": false
+          },
+          {
+            "text": "loc-025",
+            "value": "loc-025",
+            "selected": false
+          },
+          {
+            "text": "loc-026",
+            "value": "loc-026",
+            "selected": false
+          },
+          {
+            "text": "loc-027",
+            "value": "loc-027",
+            "selected": false
+          },
+          {
+            "text": "loc-028",
+            "value": "loc-028",
+            "selected": false
+          },
+          {
+            "text": "loc-029",
+            "value": "loc-029",
+            "selected": false
+          },
+          {
+            "text": "loc-030",
+            "value": "loc-030",
+            "selected": false
+          },
+          {
+            "text": "loc-031",
+            "value": "loc-031",
+            "selected": false
+          },
+          {
+            "text": "loc-032",
+            "value": "loc-032",
+            "selected": false
+          },
+          {
+            "text": "loc-033",
+            "value": "loc-033",
+            "selected": false
+          },
+          {
+            "text": "loc-034",
+            "value": "loc-034",
+            "selected": false
+          },
+          {
+            "text": "loc-035",
+            "value": "loc-035",
+            "selected": false
+          },
+          {
+            "text": "loc-036",
+            "value": "loc-036",
+            "selected": false
+          },
+          {
+            "text": "loc-037",
+            "value": "loc-037",
+            "selected": false
+          },
+          {
+            "text": "loc-038",
+            "value": "loc-038",
+            "selected": false
+          },
+          {
+            "text": "loc-039",
+            "value": "loc-039",
+            "selected": false
+          },
+          {
+            "text": "loc-040",
+            "value": "loc-040",
+            "selected": false
+          },
+          {
+            "text": "loc-041",
+            "value": "loc-041",
+            "selected": false
+          },
+          {
+            "text": "loc-042",
+            "value": "loc-042",
+            "selected": false
+          },
+          {
+            "text": "loc-043",
+            "value": "loc-043",
+            "selected": false
+          },
+          {
+            "text": "loc-044",
+            "value": "loc-044",
+            "selected": false
+          },
+          {
+            "text": "loc-045",
+            "value": "loc-045",
+            "selected": false
+          },
+          {
+            "text": "loc-046",
+            "value": "loc-046",
+            "selected": false
+          },
+          {
+            "text": "loc-047",
+            "value": "loc-047",
+            "selected": false
+          },
+          {
+            "text": "loc-048",
+            "value": "loc-048",
+            "selected": false
+          },
+          {
+            "text": "loc-049",
+            "value": "loc-049",
+            "selected": false
+          },
+          {
+            "text": "loc-050",
+            "value": "loc-050",
+            "selected": false
+          },
+          {
+            "text": "loc-051",
+            "value": "loc-051",
+            "selected": false
+          },
+          {
+            "text": "loc-052",
+            "value": "loc-052",
+            "selected": false
+          },
+          {
+            "text": "loc-053",
+            "value": "loc-053",
+            "selected": false
+          },
+          {
+            "text": "loc-054",
+            "value": "loc-054",
+            "selected": false
+          },
+          {
+            "text": "loc-055",
+            "value": "loc-055",
+            "selected": false
+          },
+          {
+            "text": "loc-056",
+            "value": "loc-056",
+            "selected": false
+          },
+          {
+            "text": "loc-057",
+            "value": "loc-057",
+            "selected": false
+          },
+          {
+            "text": "loc-058",
+            "value": "loc-058",
+            "selected": false
+          },
+          {
+            "text": "loc-059",
+            "value": "loc-059",
+            "selected": false
+          },
+          {
+            "text": "loc-060",
+            "value": "loc-060",
+            "selected": false
+          },
+          {
+            "text": "loc-061",
+            "value": "loc-061",
+            "selected": false
+          },
+          {
+            "text": "loc-062",
+            "value": "loc-062",
+            "selected": false
+          },
+          {
+            "text": "loc-063",
+            "value": "loc-063",
+            "selected": false
+          },
+          {
+            "text": "loc-064",
+            "value": "loc-064",
+            "selected": false
+          },
+          {
+            "text": "loc-065",
+            "value": "loc-065",
+            "selected": false
+          },
+          {
+            "text": "loc-066",
+            "value": "loc-066",
+            "selected": false
+          },
+          {
+            "text": "loc-067",
+            "value": "loc-067",
+            "selected": false
+          },
+          {
+            "text": "loc-068",
+            "value": "loc-068",
+            "selected": false
+          },
+          {
+            "text": "loc-069",
+            "value": "loc-069",
+            "selected": false
+          },
+          {
+            "text": "loc-070",
+            "value": "loc-070",
+            "selected": false
+          },
+          {
+            "text": "loc-071",
+            "value": "loc-071",
+            "selected": false
+          },
+          {
+            "text": "loc-072",
+            "value": "loc-072",
+            "selected": false
+          },
+          {
+            "text": "loc-073",
+            "value": "loc-073",
+            "selected": false
+          },
+          {
+            "text": "loc-074",
+            "value": "loc-074",
+            "selected": false
+          },
+          {
+            "text": "loc-075",
+            "value": "loc-075",
+            "selected": false
+          },
+          {
+            "text": "loc-076",
+            "value": "loc-076",
+            "selected": false
+          },
+          {
+            "text": "loc-077",
+            "value": "loc-077",
+            "selected": false
+          },
+          {
+            "text": "loc-078",
+            "value": "loc-078",
+            "selected": false
+          },
+          {
+            "text": "loc-079",
+            "value": "loc-079",
+            "selected": false
+          },
+          {
+            "text": "loc-080",
+            "value": "loc-080",
+            "selected": false
+          },
+          {
+            "text": "loc-081",
+            "value": "loc-081",
+            "selected": false
+          },
+          {
+            "text": "loc-082",
+            "value": "loc-082",
+            "selected": false
+          },
+          {
+            "text": "loc-083",
+            "value": "loc-083",
+            "selected": false
+          },
+          {
+            "text": "loc-084",
+            "value": "loc-084",
+            "selected": false
+          },
+          {
+            "text": "loc-085",
+            "value": "loc-085",
+            "selected": false
+          },
+          {
+            "text": "loc-086",
+            "value": "loc-086",
+            "selected": false
+          },
+          {
+            "text": "loc-087",
+            "value": "loc-087",
+            "selected": false
+          },
+          {
+            "text": "loc-088",
+            "value": "loc-088",
+            "selected": false
+          },
+          {
+            "text": "loc-089",
+            "value": "loc-089",
+            "selected": false
+          },
+          {
+            "text": "loc-090",
+            "value": "loc-090",
+            "selected": false
+          },
+          {
+            "text": "loc-091",
+            "value": "loc-091",
+            "selected": false
+          },
+          {
+            "text": "loc-092",
+            "value": "loc-092",
+            "selected": false
+          },
+          {
+            "text": "loc-093",
+            "value": "loc-093",
+            "selected": false
+          },
+          {
+            "text": "loc-094",
+            "value": "loc-094",
+            "selected": false
+          },
+          {
+            "text": "loc-095",
+            "value": "loc-095",
+            "selected": false
+          },
+          {
+            "text": "loc-096",
+            "value": "loc-096",
+            "selected": false
+          },
+          {
+            "text": "loc-097",
+            "value": "loc-097",
+            "selected": false
+          },
+          {
+            "text": "loc-098",
+            "value": "loc-098",
+            "selected": false
+          },
+          {
+            "text": "loc-099",
+            "value": "loc-099",
+            "selected": false
+          },
+          {
+            "text": "loc-100",
+            "value": "loc-100",
+            "selected": false
+          }
+        ],
+        "multi": true,
+        "includeAll": true,
+        "allValue": ".*",
+        "hide": 0
+      }
+    ]
+  },
+  "annotations": {
+    "list": []
+  },
+  "panels": [
+    {
+      "id": 1,
+      "type": "stat",
+      "title": "Скорость потока",
+      "description": "Число обработанных измерений за последнюю минуту / 60. Одно измерение = одно событие.",
+      "gridPos": {
+        "x": 0,
+        "y": 4,
+        "w": 6,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(count_over_time(iot_temperature_celsius{location_id=~\"${location:regex}\"}[1m])) / 60 or vector(0)",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "suffix: evt/s",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 2,
+      "type": "stat",
+      "title": "Обработано за 24 часа",
+      "description": "Количество событий телеметрии в выбранных зонах за последние 24 часа.",
+      "gridPos": {
+        "x": 6,
+        "y": 4,
+        "w": 6,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(count_over_time(iot_temperature_celsius{location_id=~\"${location:regex}\"}[24h])) or vector(0)",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 3,
+      "type": "stat",
+      "title": "Активные датчики",
+      "description": "Количество индивидуальных измерений в последних свежих снимках выбранных зон.",
+      "gridPos": {
+        "x": 12,
+        "y": 4,
+        "w": 6,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(last_over_time(iot_location_active_sensors{location_id=~\"${location:regex}\"}[45s]))",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 4,
+      "type": "stat",
+      "title": "Аномалии за час",
+      "description": "Аномальные индивидуальные измерения: температура, влажность или батарея. Большинство/расхождение — отдельная диагностика.",
+      "gridPos": {
+        "x": 18,
+        "y": 4,
+        "w": 6,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(sum_over_time(iot_alert{location_id=~\"${location:regex}\"}[1h])) or vector(0)",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "orange",
+                "value": 1
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 5,
+      "type": "stat",
+      "title": "Состояние геолокаций",
+      "description": "100 геолокаций loc-001 … loc-100. 3 согласованных датчика — норма; уникальная согласованная пара — большинство; 1–2 активных без противоречия — резерв. Пропуски означают отсутствие свежих снимков.",
+      "gridPos": {
+        "x": 0,
+        "y": 8,
+        "w": 16,
+        "h": 5
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s])",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "text": "Нет данных",
+                  "color": "red",
+                  "index": 0
+                },
+                "1": {
+                  "text": "Норма (3/3)",
+                  "color": "green",
+                  "index": 1
+                },
+                "2": {
+                  "text": "Резерв (1–2)",
+                  "color": "orange",
+                  "index": 2
+                },
+                "3": {
+                  "text": "Расхождение",
+                  "color": "red",
+                  "index": 3
+                },
+                "5": {
+                  "text": "Большинство (2/3)",
+                  "color": "orange",
+                  "index": 4
+                }
+              }
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет свежих данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 6,
+      "type": "stat",
+      "title": "Генератор",
+      "description": "Пауза останавливает измерения, но шлюз передаёт пустые контрольные снимки.",
+      "gridPos": {
+        "x": 16,
+        "y": 8,
+        "w": 4,
+        "h": 5
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "max(last_over_time(iot_producer_paused{location_id=~\"${location:regex}\"}[45s]))",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "text": "Работает",
+                  "color": "green",
+                  "index": 0
+                },
+                "1": {
+                  "text": "Пауза",
+                  "color": "orange",
+                  "index": 1
+                }
+              }
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 7,
+      "type": "stat",
+      "title": "Возраст телеметрии",
+      "description": "Секунды от самого свежего обработанного снимка выбранных зон.",
+      "gridPos": {
+        "x": 20,
+        "y": 8,
+        "w": 4,
+        "h": 5
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "time() - max(last_over_time(iot_location_event_timestamp_seconds{location_id=~\"${location:regex}\"}[45s]))",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "s",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              },
+              {
+                "color": "orange",
+                "value": 20
+              },
+              {
+                "color": "red",
+                "value": 40
+              }
+            ]
+          },
+          "decimals": 1,
+          "noValue": "Нет связи",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 8,
+      "type": "state-timeline",
+      "title": "История резервирования",
+      "description": "100 геолокаций loc-001 … loc-100. 3 согласованных датчика — норма; уникальная согласованная пара — большинство; 1–2 активных без противоречия — резерв. Пропуски означают отсутствие свежих снимков.",
+      "gridPos": {
+        "x": 0,
+        "y": 13,
+        "w": 24,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s])",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "text": "Нет данных",
+                  "color": "red",
+                  "index": 0
+                },
+                "1": {
+                  "text": "Норма (3/3)",
+                  "color": "green",
+                  "index": 1
+                },
+                "2": {
+                  "text": "Резерв (1–2)",
+                  "color": "orange",
+                  "index": 2
+                },
+                "3": {
+                  "text": "Расхождение",
+                  "color": "red",
+                  "index": 3
+                },
+                "5": {
+                  "text": "Большинство (2/3)",
+                  "color": "orange",
+                  "index": 4
+                }
+              }
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "lineWidth": 0,
+            "fillOpacity": 80,
+            "spanNulls": false
+          },
+          "noValue": "Нет свежих данных"
+        },
+        "overrides": []
+      },
+      "options": {
+        "mergeValues": true,
+        "showValue": "auto",
+        "alignValue": "center",
+        "rowHeight": 0.8,
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "single",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "type": "timeseries",
+      "title": "Температура геолокации",
+      "description": "Среднее согласованных датчиков (3, 2 или 1); при уникальном большинстве исключён третий. При неоднозначном расхождении значения нет.",
+      "gridPos": {
+        "x": 0,
+        "y": 20,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_temperature_celsius{location_id=~\"${location:regex}\"}[45s]) and on(location_id) ((last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 1) or (last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 2) or (last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 5))",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "celsius",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 10,
+      "type": "timeseries",
+      "title": "Влажность геолокации",
+      "description": "Среднее согласованных датчиков (3, 2 или 1); при уникальном большинстве исключён третий. При неоднозначном расхождении значения нет.",
+      "gridPos": {
+        "x": 12,
+        "y": 20,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_humidity_percent{location_id=~\"${location:regex}\"}[45s]) and on(location_id) ((last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 1) or (last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 2) or (last_over_time(iot_location_status{location_id=~\"${location:regex}\"}[45s]) == 5))",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "min": 0,
+          "max": 100
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 11,
+      "type": "timeseries",
+      "title": "Расхождение температуры",
+      "description": "Максимум минус минимум среди активных датчиков в одном снимке.",
+      "gridPos": {
+        "x": 0,
+        "y": 28,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_temperature_delta_celsius{location_id=~\"${location:regex}\"}[45s]) and on(location_id) (last_over_time(iot_location_active_sensors{location_id=~\"${location:regex}\"}[45s]) >= 2)",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "vector(1.5)",
+          "legendFormat": "Порог 1,5 °C",
+          "refId": "B",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "celsius",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 12,
+      "type": "timeseries",
+      "title": "Расхождение влажности",
+      "description": "Максимум минус минимум среди активных датчиков в одном снимке.",
+      "gridPos": {
+        "x": 12,
+        "y": 28,
+        "w": 12,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_location_humidity_delta_percent{location_id=~\"${location:regex}\"}[45s]) and on(location_id) (last_over_time(iot_location_active_sensors{location_id=~\"${location:regex}\"}[45s]) >= 2)",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "vector(5)",
+          "legendFormat": "Порог 5 п.п.",
+          "refId": "B",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "suffix: п.п.",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 13,
+      "type": "state-timeline",
+      "title": "Активность отдельных датчиков",
+      "description": "Фактическое присутствие индивидуального измерения в свежем снимке Spark.",
+      "gridPos": {
+        "x": 0,
+        "y": 35,
+        "w": 24,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_sensor_active{location_id=~\"${location:regex}\"}[45s])",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "text": "Неактивен",
+                  "color": "red",
+                  "index": 0
+                },
+                "1": {
+                  "text": "Активен",
+                  "color": "green",
+                  "index": 1
+                }
+              }
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "lineWidth": 0,
+            "fillOpacity": 80,
+            "spanNulls": false
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "mergeValues": true,
+        "showValue": "auto",
+        "alignValue": "center",
+        "rowHeight": 0.8,
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "single",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 14,
+      "type": "timeseries",
+      "title": "Температура каждого датчика",
+      "description": "Не усредняется. Ряд отображается при активном датчике, в том числе при расхождении пары.",
+      "gridPos": {
+        "x": 0,
+        "y": 43,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_temperature_celsius{location_id=~\"${location:regex}\"}[1m]) and on(location_id,device_id) (last_over_time(iot_sensor_active{location_id=~\"${location:regex}\"}[45s]) == 1)",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "celsius",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 15,
+      "type": "timeseries",
+      "title": "Влажность каждого датчика",
+      "description": "Не усредняется. Ряд отображается при активном датчике, в том числе при расхождении пары.",
+      "gridPos": {
+        "x": 12,
+        "y": 43,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_humidity_percent{location_id=~\"${location:regex}\"}[1m]) and on(location_id,device_id) (last_over_time(iot_sensor_active{location_id=~\"${location:regex}\"}[45s]) == 1)",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          },
+          "min": 0,
+          "max": 100
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 16,
+      "type": "stat",
+      "title": "Напряжение батареи — последнее измерение",
+      "description": "Отдельное напряжение каждого датчика; последнее за 24 часа, включая выключенные датчики. Активность показана выше.",
+      "gridPos": {
+        "x": 0,
+        "y": 51,
+        "w": 24,
+        "h": 5
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_battery_voltage_volts{location_id=~\"${location:regex}\"}[24h])",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "volt",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "red",
+                "value": null
+              },
+              {
+                "color": "green",
+                "value": 3.3
+              }
+            ]
+          },
+          "decimals": 3,
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 17,
+      "type": "timeseries",
+      "title": "История батарей",
+      "description": "Напряжение отдельного датчика; 3.3 В — порог низкого заряда.",
+      "gridPos": {
+        "x": 0,
+        "y": 56,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_battery_voltage_volts{location_id=~\"${location:regex}\"}[1m]) and on(location_id,device_id) (last_over_time(iot_sensor_active{location_id=~\"${location:regex}\"}[45s]) == 1)",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "vector(3.3)",
+          "legendFormat": "Порог 3,3 В",
+          "refId": "B",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "volt",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 3,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 18,
+      "type": "timeseries",
+      "title": "Интенсивность потока по зонам",
+      "description": "События в скользящем окне одной минуты; группировка по location_id.",
+      "gridPos": {
+        "x": 12,
+        "y": 56,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum by(location_id) (count_over_time(iot_temperature_celsius{location_id=~\"${location:regex}\"}[1m]))",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "suffix: evt/min",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 19,
+      "type": "timeseries",
+      "title": "Аномалии по датчикам",
+      "description": "Число событий с флагом аномалии в скользящем окне одной минуты.",
+      "gridPos": {
+        "x": 0,
+        "y": 64,
+        "w": 24,
+        "h": 7
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum_over_time(iot_alert{location_id=~\"${location:regex}\"}[1m])",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 20,
+      "type": "timeseries",
+      "title": "Spark: окно температуры 60 с",
+      "description": "Вычисляется Spark, не Grafana. Сдвиг окна 10 с, watermark 15 с; точки публикуются после закрытия окна.",
+      "gridPos": {
+        "x": 0,
+        "y": 71,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_window_temperature_avg_celsius{location_id=~\"${location:regex}\"}[30s])",
+          "legendFormat": "{{location_id}} средняя",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_window_temperature_min_celsius{location_id=~\"${location:regex}\"}[30s])",
+          "legendFormat": "{{location_id}} мин.",
+          "refId": "B",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_window_temperature_max_celsius{location_id=~\"${location:regex}\"}[30s])",
+          "legendFormat": "{{location_id}} макс.",
+          "refId": "C",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "celsius",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 21,
+      "type": "timeseries",
+      "title": "Spark: окно влажности 60 с",
+      "description": "Среднее по достоверным снимкам. Окно после watermark 15 с.",
+      "gridPos": {
+        "x": 12,
+        "y": 71,
+        "w": 12,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_window_humidity_avg_percent{location_id=~\"${location:regex}\"}[30s])",
+          "legendFormat": "{{location_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "percent",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 2,
+          "color": {
+            "mode": "palette-classic"
+          },
+          "custom": {
+            "drawStyle": "line",
+            "lineInterpolation": "linear",
+            "lineWidth": 2,
+            "fillOpacity": 8,
+            "showPoints": "never",
+            "spanNulls": false,
+            "axisPlacement": "auto",
+            "scaleDistribution": {
+              "type": "linear"
+            },
+            "thresholdsStyle": {
+              "mode": "off"
+            }
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "legend": {
+          "displayMode": "table",
+          "placement": "bottom",
+          "calcs": [
+            "lastNotNull"
+          ],
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "multi",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 22,
+      "type": "state-timeline",
+      "title": "Подозрительные датчики (голосование)",
+      "description": "1 — измерение исключено уникальной согласованной парой. При неоднозначном расхождении виновник не назначается.",
+      "gridPos": {
+        "x": 0,
+        "y": 79,
+        "w": 24,
+        "h": 8
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "last_over_time(iot_sensor_suspect{location_id=~\"${location:regex}\"}[45s])",
+          "legendFormat": "{{location_id}} / {{device_id}}",
+          "refId": "A",
+          "instant": false,
+          "range": true,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "none",
+          "mappings": [
+            {
+              "type": "value",
+              "options": {
+                "0": {
+                  "text": "Не исключён",
+                  "color": "green",
+                  "index": 0
+                },
+                "1": {
+                  "text": "Подозрительный",
+                  "color": "red",
+                  "index": 1
+                }
+              }
+            }
+          ],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "color": {
+            "mode": "thresholds"
+          },
+          "custom": {
+            "lineWidth": 0,
+            "fillOpacity": 80,
+            "spanNulls": false
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "mergeValues": true,
+        "showValue": "auto",
+        "alignValue": "center",
+        "rowHeight": 0.8,
+        "legend": {
+          "displayMode": "list",
+          "placement": "bottom",
+          "showLegend": true
+        },
+        "tooltip": {
+          "mode": "single",
+          "sort": "none"
+        }
+      }
+    },
+    {
+      "id": 23,
+      "type": "stat",
+      "title": "Парк: активные датчики из 300",
+      "description": "Все зоны, независимо от фильтра.",
+      "gridPos": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(last_over_time(iot_sensor_active[45s]))",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 24,
+      "type": "stat",
+      "title": "Парк: зоны с большинством / расхождением",
+      "description": "Все зоны с выявленной проблемой, независимо от фильтра.",
+      "gridPos": {
+        "x": 8,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(last_over_time(iot_location_status[45s]) == bool 5) or vector(0)",
+          "legendFormat": "Большинство",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        },
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "sum(last_over_time(iot_location_status[45s]) == bool 3) or vector(0)",
+          "legendFormat": "Расхождение",
+          "refId": "B",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    },
+    {
+      "id": 25,
+      "type": "stat",
+      "title": "Парк: геолокации с актуальным снимком",
+      "description": "Ожидается 100 зон. При отставании Spark число снижается.",
+      "gridPos": {
+        "x": 16,
+        "y": 0,
+        "w": 8,
+        "h": 4
+      },
+      "datasource": {
+        "type": "prometheus",
+        "uid": "pulsestream-vm"
+      },
+      "targets": [
+        {
+          "datasource": {
+            "type": "prometheus",
+            "uid": "pulsestream-vm"
+          },
+          "editorMode": "code",
+          "expr": "count(last_over_time(iot_location_status[45s])) or vector(0)",
+          "legendFormat": "",
+          "refId": "A",
+          "instant": true,
+          "range": false,
+          "interval": "10s"
+        }
+      ],
+      "fieldConfig": {
+        "defaults": {
+          "unit": "short",
+          "mappings": [],
+          "thresholds": {
+            "mode": "absolute",
+            "steps": [
+              {
+                "color": "green",
+                "value": null
+              }
+            ]
+          },
+          "decimals": 0,
+          "noValue": "Нет данных",
+          "color": {
+            "mode": "thresholds"
+          }
+        },
+        "overrides": []
+      },
+      "options": {
+        "reduceOptions": {
+          "values": false,
+          "calcs": [
+            "lastNotNull"
+          ],
+          "fields": ""
+        },
+        "orientation": "auto",
+        "textMode": "auto",
+        "colorMode": "value",
+        "graphMode": "none",
+        "justifyMode": "auto",
+        "wideLayout": true
+      }
+    }
+  ]
+}
